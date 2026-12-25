@@ -74,6 +74,3 @@ This project demonstrates how Machine Learning can help businesses understand cu
 
 ## Author
   Nida Perveen
-
-## Author
-Nida Malik
