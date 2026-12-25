@@ -73,4 +73,7 @@ This project demonstrates how Machine Learning can help businesses understand cu
 - Add more charts and filters to the dashboard
 
 ## Author
+  Nida Perveen
+
+## Author
 Nida Malik
