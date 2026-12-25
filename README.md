@@ -62,4 +62,4 @@ This project demonstrates how Machine Learning can help businesses understand cu
 - Build a complete dashboard for business analysis
 
 ## Author
-Nida Malik
+Nida Perveen
